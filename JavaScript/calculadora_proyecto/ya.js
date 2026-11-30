@@ -1,8 +1,6 @@
-function filterGifts(gifts) {
-  return gifts.filter((gift) => !gift.includes('#'));
-}
-
-const gifts = ['car', 'doll#arm', 'ball', '#train']
-
-const good1 = filterGifts(gifts)
-console.log(good1)
+const btn = document.getElementById("prompt-btn");
+const output = document.getElementById("output");
+btn.addEventListener("click", () => {
+  const userName = prompt("What is your name?", "Guest");
+  output.textContent = "Hello, " + userName + "!";
+});

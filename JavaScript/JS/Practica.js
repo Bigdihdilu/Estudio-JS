@@ -11,6 +11,13 @@ const precios = [159, 124, 28, 45, 219, 79, 50, 98];
 
 const barato = precios.filter(precios => precios < 60);
 
+function filterArray(array) {
+    for (let index = 0; index < array.length; index++) {
+        const element = array[index];
+        console.log(element);
+    }
+}
+
 console.log(barato);
 
 
@@ -38,7 +45,9 @@ const employeesList = Employees.forEach(Employee => {
 //Reduce agrupa todos los valores del array y los acumula a un solo resultado. Ese resultado puede ser numero, texto, objeto e incluso otro array.
 const bills = [ 120, 246, 33, 40, 120 ];
 
-const totalBills = bills.reduce((total, bills) => total + bills, 0)
+const totalBills = bills.reduce((total, bill) => total + bill, 0)
+
+
 
 console.log(totalBills);
 
@@ -76,3 +85,12 @@ const components = ["Ram", "SSD", "MotherBoard", "Graphic", "HDD"]
 const wantedComponents = components.slice(1, 3)
 
 console.log(wantedComponents);
+
+
+const nose = ' http://localhost:8000/api/client/'
+
+console.log(nose.slice(18,22))
+
+const caja = document.getElementById("caja")
+const boton = document.getElementById('buttonxd')
+boton.addEventListener("click", () => {console.log('hola')})
