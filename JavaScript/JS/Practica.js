@@ -10,14 +10,12 @@ console.log(tasa);
 const precios = [159, 124, 28, 45, 219, 79, 50, 98];
 
 const barato = precios.filter(precios => precios < 60);
+const yah = []
 
 function filterArray(array) {
-    for (let index = 0; index < array.length; index++) {
-        const element = array[index];
-        console.log(element);
-    }
+    for (let i = 0; i < array.length; i++) {
 }
-
+console.log(filterArray);
 console.log(barato);
 
 
@@ -93,4 +91,4 @@ console.log(nose.slice(18,22))
 
 const caja = document.getElementById("caja")
 const boton = document.getElementById('buttonxd')
-boton.addEventListener("click", () => {console.log('hola')})
+boton.addEventListener("click", () => {console.log('hola')})}
