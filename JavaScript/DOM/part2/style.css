@@ -1,0 +1,102 @@
+html {
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #efefef;
+}
+
+header {
+    background-color: #364552;
+    color: white;
+    padding: 0.5rem 2rem;
+}
+
+header nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+header .item1, .item2{
+    color: #fff;
+    background-color: hsl(0, 0%, 21%);
+    padding: 10px;
+    display: inline-block;
+    border-radius: 0.1rem;
+}
+
+
+header h1 {
+    font-size: 4rem;
+    text-align: center;
+    margin: 15px;
+
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px;
+    overflow-x: auto;
+    box-sizing: border-box;
+}
+
+.post{
+    flex: 0 0 400px;
+}
+
+section article {
+    transition: box-shadow 0.3s ease;
+    background-color: #fff;
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    padding: 0.25rem 0;
+    cursor: pointer;
+}
+
+section article:hover {
+    box-shadow: 0 0.1rem 0.2rem rgba(0, 0, 0, 0.6)
+}
+
+section article h2, section article p {
+    margin: 1rem;
+}
+
+footer {
+    background-color: #222;
+    padding: 3rem;
+    color: #fff;
+}
+
+footer section {
+    float: right;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    transition: color 0.3s ease;
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: cornflowerblue;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        display: grid;
+        width: 400px;
+        overflow-x: unset;
+    }
+}
